@@ -157,7 +157,7 @@ def build_post(p, out_dir="blog", robots="index,follow"):
     body = ['<div class="wrap post" lang="es">', "{{NAV}}",
             f'<nav class="crumbs" aria-label="Migas"><a href="{root}">Inicio</a> › <a href="{root}blog/">Blog</a> › <span>{e(p["title"])}</span></nav>',
             '<article>', f'<header class="ph"><span class="pk">{e(p.get("category", "Blog"))}</span><h1>{e(p["title"])}</h1>',
-            f'<p class="pm">Por {e(p.get("author", SITE["author"]))} · Actualizado el <time datetime="{p["updated"]}">{fecha(p["updated"])}</time> · {max(1, round(p["words"] / 200))} min de lectura</p></header>']
+            f'<p class="pm">Por <a href="{root}{SITE["author_page"]}">{e(p.get("author", SITE["author"]))}</a>, padre de niños neurodivergentes · Actualizado el <time datetime="{p["updated"]}">{fecha(p["updated"])}</time> · {max(1, round(p["words"] / 200))} min de lectura</p></header>']
     if p.get("summary"):
         body.append('<div class="tldr"><b>En resumen</b><ul>' + "".join(f"<li>{e(x)}</li>" for x in p["summary"]) + "</ul></div>")
     body.append(f'<div class="prose">{p["body"]}</div>')
@@ -172,7 +172,7 @@ def build_post(p, out_dir="blog", robots="index,follow"):
     graph = [ORG, {"@type": "BlogPosting", "@id": url + "#article", "headline": p["title"], "description": p["description"],
                    "datePublished": p["date"], "dateModified": p["updated"], "inLanguage": "es", "mainEntityOfPage": url,
                    "image": BASE + p.get("image", "/img/encabezado.jpg"), "wordCount": p["words"],
-                   "author": {"@type": "Organization", "name": p.get("author", SITE["author"]), "url": BASE + "/"},
+                   "author": {"@type": "Person", "name": p.get("author", SITE["author"]), "description": SITE["author_bio"], "url": BASE + "/" + SITE["author_page"]},
                    "publisher": {"@id": BASE + "/#org"}, "about": p.get("keywords", []), "keywords": ", ".join(p.get("keywords", [])),
                    "citation": [s["url"] for s in sources]},
              {"@type": "BreadcrumbList", "itemListElement": [

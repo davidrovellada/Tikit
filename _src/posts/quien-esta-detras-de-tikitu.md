@@ -1,0 +1,60 @@
+---
+title: "Quién está detrás de Tikitú: un padre, no un psicólogo"
+description: "Soy David, padre y marido de personas neurodivergentes. Te cuento por qué creé Tikitú, desde dónde escribo este blog y qué puedes esperar de él."
+date: 2026-11-30
+category: Sobre Tikitú
+draft: true
+keywords: [Tikitú, neurodivergencia, familia, TDAH, TEA, altas capacidades, dislexia, crianza]
+summary:
+  - Tikitú lo ha creado David, padre y marido de personas neurodivergentes. No es psicólogo ni médico.
+  - Nació de la vida diaria en casa, de buscar algo claro, sencillo y sin distracciones para las rutinas.
+  - En este blog contará lo que funciona en casa, siempre con fuentes y sin sustituir a los profesionales.
+faq:
+  - q: ¿Quién ha creado Tikitú?
+    a: Tikitú lo ha creado David Rovellada, padre y marido de personas neurodivergentes, a partir de lo que ha vivido y aprendido en casa. No es psicólogo ni médico.
+  - q: ¿Los artículos de este blog son consejo profesional?
+    a: No. Son experiencias y recursos de una familia, explicados con cuidado y con fuentes. Para valorar o tratar a un niño, lo correcto es acudir a profesionales de la salud y la educación.
+  - q: ¿Por qué Tikitú es gratis?
+    a: Porque se creó para ayudar a otras familias como la nuestra. No tiene anuncios ni compras dentro de la app, y se mantiene con enlaces de afiliado a Amazon que solo ven los padres.
+---
+
+Hola, soy **David**. Antes de hablar de rutinas, pictogramas o temporizadores, quiero contarte quién escribe este blog y desde dónde lo hago.
+
+## No soy psicólogo. Soy padre (y marido)
+
+No soy psicólogo, ni médico, ni pedagogo. Soy **padre y marido de personas neurodivergentes**. Lo que sé no lo he aprendido en una consulta, sino en el día a día: en las mañanas con prisas, en los cambios de plan que se convierten en una montaña, en las tareas que no hay manera de empezar y en las pequeñas victorias que nadie de fuera ve, pero que en casa celebramos como goles en el último minuto.
+
+También he aprendido que **cada cerebro funciona a su manera**, que lo que a uno le ayuda a otro le sobra, y que casi todo mejora cuando dejamos de pedir «que se comporte como los demás» y empezamos a preguntarnos **qué necesita**.
+
+## Por qué creé Tikitú
+
+Probamos muchas cosas: cartulinas con dibujos, gomets, tablas de puntos en la nevera, alarmas en el móvil… Algunas funcionaban unos días y luego dejaban de hacerlo. Otras eran tan complicadas, o tenían tantos colores, sonidos y premios por todas partes, que distraían más de lo que ayudaban.
+
+Quería algo **claro, sencillo y sin distracciones**:
+
+- Tareas con **pictogramas**, para entenderlas de un vistazo y sin necesidad de leer.
+- **Puntos** que se ganan con esfuerzo y un **premio a la vista**, para no perder la motivación por el camino.
+- Un **temporizador visual**, para ver el tiempo en vez de imaginarlo.
+- Un **modo foco** que enseña una sola tarea, para no agobiarse con la lista entera.
+- Y que, de paso, aprendieran **lo básico del dinero**: ganar, ahorrar, esperar y elegir.
+
+Así nació **Tikitú**. La hice para nosotros y la comparto **gratis, sin anuncios y sin recoger datos**, porque sé que hay muchas familias buscando lo mismo.
+
+## Qué vas a encontrar en este blog
+
+- **Lo que nos funciona en casa**, explicado paso a paso, con ejemplos que puedas copiar.
+- **Información contrastada**, con enlaces a asociaciones y fuentes fiables, para que puedas profundizar.
+- **Mitos y realidades** sobre el TDAH, el TEA, las altas capacidades o la dislexia, para que la gente de alrededor (familia, amigos, profesores) entienda mejor a nuestros hijos.
+- **Educación financiera** para niños, porque aprender a gestionar el dinero también es aprender a esperar y a decidir.
+
+## Lo que no vas a encontrar
+
+- **Diagnósticos ni tratamientos.** Si algo de lo que lees te hace pensar en tu hijo o en ti, habla con profesionales: pediatría, psicología, orientación escolar o las asociaciones de cada condición.
+- **Fórmulas mágicas.** Lo que funciona en una casa puede no funcionar en otra. Por eso todo lo que propongo se puede adaptar.
+- **Culpa.** Ya cargamos con bastante.
+
+## Escríbeme
+
+Si tienes una idea, una duda o quieres contarme qué os funciona a vosotros, escríbeme a [davidrovellada@gmail.com](mailto:davidrovellada@gmail.com). Leo todos los correos.
+
+> Ningún niño debería sentirse roto por funcionar distinto. Si Tikitú y este blog ayudan a que alguno se sienta un poco más comprendido, habrá merecido la pena.

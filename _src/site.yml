@@ -6,5 +6,7 @@ domain: ""            # p. ej. tikitu.app  → crea el archivo CNAME
 app_store_id: "6841043798"
 app_store_live: false # true cuando Apple la publique: el botón pasa a «Descárgala en la App Store»
 email: davidrovellada@gmail.com
-author: Equipo de Tikitú
+author: David Rovellada
+author_bio: Padre y marido de personas neurodivergentes y creador de Tikitú. No es psicólogo ni médico.
+author_page: blog/quien-esta-detras-de-tikitu/
 description: Tikitú es una app gratuita para iPhone y iPad que ayuda a los niños a hacer sus rutinas con pictogramas, puntos y premios. Pensada para niños con TDAH, TEA, altas capacidades o dislexia, y útil para todas las familias. Sin anuncios y sin cuentas.
