@@ -96,23 +96,31 @@ footer{padding-block:28px 48px;color:var(--muted);font-size:14px;font-weight:600
 .legal h3:nth-of-type(5n+2)::before{background:var(--c1)}.legal h3:nth-of-type(5n+3)::before{background:var(--c2)}.legal h3:nth-of-type(5n+4)::before{background:var(--c4)}.legal h3:nth-of-type(5n+5)::before{background:var(--c5)}
 .shots figure:nth-child(odd) img{transform:rotate(-1.2deg)}.shots figure:nth-child(even) img{transform:rotate(1.2deg)}
 .shots{padding-inline:4px}
-.banner{display:block;width:100%;height:auto;border-radius:24px;margin:4px 0 22px;box-shadow:0 10px 30px rgba(35,37,58,.12)}
+.banner{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 10px 30px rgba(35,37,58,.12)}
+.top{margin:8px 0 26px}.bannerlink{display:block;border-radius:24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.dl{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 18px;margin-top:18px}
+.store{display:inline-flex;align-items:center;gap:10px;background:#111;color:#fff;text-decoration:none;border-radius:14px;padding:9px 20px 9px 16px;font-weight:700;font-size:21px;line-height:1.05;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.store small{display:block;font-size:12px;font-weight:600;opacity:.85}.store .ap{flex:none}
+.store:hover{transform:translateY(-1px)}
+.dl .chips{justify-content:center}
+@media (prefers-color-scheme:dark){.store{background:#fff;color:#111}}
 @media (max-width:520px){.hero{grid-template-columns:1fr}.hero img{width:96px;height:96px}}
 </style>
 </head>
 <body>
 
 <div class="wrap" lang="es">
-  <header class="hero">
-    <img src="img/icono.png" alt="Icono de Tikitú">
-    <div>
-      <h1 class="logo" aria-label="Tikitú"><span>T</span><span>i</span><span>k</span><span>i</span><span>t</span><span>ú</span></h1>
-      <p class="tag">La app de pictogramas que ayuda a los peques con sus rutinas diarias y con su educación financiera.</p>
+  <header class="top">
+    <h1 class="sr">Tikitú: tareas con pictogramas, puntos y premios</h1>
+    <a class="bannerlink" href="https://apps.apple.com/app/id6841043798" aria-label="Descargar Tikitú en la App Store">
+      <img class="banner" src="img/encabezado.jpg" width="1600" height="686" alt="Tikitú: tareas con pictogramas, puntos y premios que ellos eligen. Temporizador, modo foco y su tienda.">
+    </a>
+    <div class="dl">
+      <a class="store" href="https://apps.apple.com/app/id6841043798"><svg class="ap" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M5 20h14"/></svg><span><small>Descárgala en la</small>App Store</span></a>
       <div class="chips"><span class="chip">Gratis</span><span class="chip">Sin anuncios</span><span class="chip">Sin cuentas</span><span class="chip">Para iPhone y iPad</span></div>
-      <span class="badge">Próximamente en la App Store</span>
     </div>
   </header>
-  <img class="banner" src="img/encabezado.jpg" width="1600" height="686" alt="Tikitú: tareas con pictogramas, puntos y premios que ellos eligen. Temporizador, modo foco y su tienda.">
 
   <section>
     <div class="why">
