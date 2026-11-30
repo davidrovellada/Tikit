@@ -7,6 +7,7 @@ draft: true
 keywords: [Tikitú, neurodivergencia, familia, TDAH, TEA, altas capacidades, dislexia, crianza]
 summary:
   - Tikitú lo ha creado David, padre y marido de personas neurodivergentes. No es psicólogo ni médico.
+  - Nace de las dudas ante las señales, de la falta de un diagnóstico, de la incomprensión en el colegio y de atar cabos a solas, entre papá y mamá.
   - Nació de la vida diaria en casa, de buscar algo claro, sencillo y sin distracciones para las rutinas.
   - El blog quiere acompañar a las familias con dudas o que ya no saben qué intentar, ayudar a comprender a familiares, maestros y amigos, y que la sociedad normalice que hay mentes que funcionan de forma diferente, ni mejor ni peor.
   - Contará lo que funciona en casa, errores y aprendizajes incluidos, siempre con fuentes y sin sustituir a los profesionales.
@@ -43,7 +44,9 @@ Así nació **Tikitú**. La hice para nosotros y la comparto **gratis, sin anunc
 
 ## Para qué existe este blog
 
-Este blog nace con un propósito sencillo: **que nadie tenga que recorrer este camino a oscuras**.
+Este blog nace de nuestra propia historia. De **las dudas ante unas señales** que no sabíamos interpretar. De **la falta de un diagnóstico** que les pusiera nombre. De **la incomprensión en el colegio**, cuando lo que veían era un niño que «no se esforzaba» o «no se portaba bien». Y de muchas noches **atando cabos a solas, entre papá y mamá**, leyendo, preguntando y probando, sin nadie que nos dijera si íbamos por buen camino.
+
+Por eso tiene un propósito sencillo: **que ninguna familia tenga que recorrer este camino a oscuras**.
 
 **Para las familias con dudas.** Para esos padres y madres que intuyen que su hijo funciona de otra manera pero no terminan de verlo claro, y para los que lo han probado casi todo y ya no saben qué más intentar. Aquí encontraréis comprensión, ideas y trucos que se pueden aplicar mañana mismo, y también errores, experiencias y aprendizajes contados con honestidad. Porque a veces lo que más ayuda es saber que **no estás solo**.
 
