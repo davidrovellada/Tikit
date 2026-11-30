@@ -32,7 +32,7 @@ También he aprendido que **cada cerebro funciona a su manera**, que lo que a un
 
 Probamos de todo. También cosas de las que no me siento orgulloso: **sobornos** («si te vistes ya, luego te doy…») y, sí, **gritos**. Lo sé: mal. Pero lo cuento porque sé que no somos los únicos, y porque reconocerlo fue el primer paso para buscar otra manera. Los sobornos funcionaban un rato y luego había que subir la apuesta; los gritos solo conseguían que todos acabáramos peor.
 
-Probamos también cartulinas con dibujos, gomets, tablas de puntos en la nevera, alarmas en el móvil… Algunas funcionaban unos días y luego dejaban de hacerlo. Otras eran tan complicadas, o tenían tantos colores, sonidos y premios por todas partes, que distraían más de lo que ayudaban.
+Probamos también cartulinas con dibujos, gomets, tablas de puntos en la nevera, relojes de arena, alarmas en el móvil… Algunas funcionaban unos días y luego dejaban de hacerlo. Otras eran tan complicadas, o tenían tantos colores, sonidos y premios por todas partes, que distraían más de lo que ayudaban.
 
 Quería algo **claro, sencillo y sin distracciones**:
 
