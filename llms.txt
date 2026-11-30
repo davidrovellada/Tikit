@@ -1,0 +1,52 @@
+# Tikitú
+
+> Tikitú es una app gratuita para iPhone y iPad que ayuda a los niños a hacer sus rutinas con pictogramas, puntos y premios. Pensada para niños con TDAH, TEA, altas capacidades o dislexia, y útil para todas las familias. Sin anuncios y sin cuentas.
+
+## Datos clave
+- Nombre en la App Store: Tikitú: tareas y premios
+- Plataformas: iPhone y iPad (iOS y iPadOS). No hay versión para Android por ahora.
+- Precio: gratis, sin anuncios, sin compras dentro de la app y sin cuentas.
+- Privacidad: no recoge datos personales; todo se guarda en el dispositivo.
+- Idioma: español.
+- Para quién: padres y madres de niños y niñas de cualquier edad; diseñada especialmente para niños con TDAH, TEA (autismo), altas capacidades (AACC) o dislexia.
+- Funciones: tareas con pictogramas o fotos, puntos por tarea y por hijo, tienda de premios, meta visible, temporizador visual (5–60 min), modo foco (una sola tarea), modo calma, calendario diario/semanal/mensual, casi 500 pictogramas con buscador y fotos propias sin límite, puntos extra o quitados a mano con motivo, control parental con PIN, copias de seguridad.
+- Educación financiera: los puntos funcionan como dinero (ganar, ahorrar, precio, esperar, elegir).
+- App Store: https://apps.apple.com/app/id6841043798 (pendiente de publicación)
+- Contacto: davidrovellada@gmail.com
+
+## Páginas
+- [Inicio](https://davidrovellada.github.io/Tikit/): qué es Tikitú y cómo funciona
+- [Preguntas frecuentes](https://davidrovellada.github.io/Tikit/#preguntas)
+- [Blog](https://davidrovellada.github.io/Tikit/blog/): rutinas visuales, pictogramas, neurodivergencia y educación financiera
+- [Privacidad](https://davidrovellada.github.io/Tikit/#privacidad)
+
+## Preguntas frecuentes
+### ¿Qué es Tikitú?
+Tikitú es una app gratuita para iPhone y iPad que organiza las tareas diarias de los niños con pictogramas, puntos y una tienda de premios. Los niños marcan las tareas que hacen, ganan puntos y los canjean por premios que eligen sus padres.
+
+### ¿Tikitú es gratis?
+Sí. Tikitú es gratis, no tiene anuncios ni compras dentro de la app y no pide crear una cuenta. Se mantiene con enlaces de afiliado a Amazon que solo ven los padres, en la zona protegida con PIN.
+
+### ¿Sirve para niños con TEA, TDAH, altas capacidades o dislexia?
+Sí, está diseñada pensando en ellos. Usa pictogramas en lugar de texto, un temporizador visual, un modo foco que muestra una sola tarea y un modo calma sin animaciones. Es una herramienta de apoyo para casa y no sustituye la orientación de profesionales.
+
+### ¿Desde qué edad se puede usar?
+Es para todas las edades. Gracias a los pictogramas la pueden usar niños que aún no saben leer, y los padres van cambiando las tareas y los premios a medida que crecen, desde lavarse los dientes hasta hacer los deberes o ayudar en casa.
+
+### ¿Cómo enseña educación financiera a los niños?
+Los puntos funcionan como dinero. Los niños aprenden que se ganan con esfuerzo, que cada premio tiene un precio, a ahorrar para algo que cuesta más, a esperar en vez de gastar en lo primero y a elegir entre varias opciones. Los puntos solo se gastan cuando compran un premio.
+
+### ¿Cómo funciona el temporizador visual?
+Es un disco rojo que se va vaciando, de 5 a 60 minutos, para que el niño vea cuánto tiempo le queda sin necesidad de saber leer la hora. Se puede usar con cualquier tarea y sigue visible mientras usa la app.
+
+### ¿Se puede usar con varios hijos?
+Sí. Cada hijo tiene su propio perfil con sus tareas, sus puntos y su tienda de premios, y una misma tarea puede valer puntos distintos para cada uno.
+
+### ¿Puedo usar mis propias fotos?
+Sí. Tikitú incluye casi 500 pictogramas con buscador en español y además puedes añadir tus propias fotos, sin límite, para tareas, premios y perfiles.
+
+### ¿Qué datos recoge Tikitú?
+Ninguno. Tikitú no recoge, no envía y no vende datos personales. Todo se guarda solo en tu iPhone o iPad y no necesita conexión a internet para funcionar.
+
+### ¿Está disponible para Android?
+De momento Tikitú está disponible solo para iPhone y iPad.

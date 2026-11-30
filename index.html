@@ -3,126 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Tikitú</title>
-<meta name="description" content="Tikitú: la app de pictogramas que ayuda a los peques con sus rutinas diarias y con su educación financiera. Gratis y sin anuncios.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@500;700;800&display=swap">
+<title>Tikitú: rutinas con pictogramas, puntos y premios para niños (TDAH, TEA)</title>
+<meta name="description" content="Tikitú es una app gratuita para iPhone y iPad que ayuda a los niños a hacer sus rutinas con pictogramas, puntos y premios. Pensada para niños con TDAH, TEA, altas capacidades o dislexia, y útil para todas las familias. Sin anuncios y sin cuentas.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://davidrovellada.github.io/Tikit/">
 <link rel="icon" href="img/icono.png">
-<meta property="og:title" content="Tikitú">
-<meta property="og:image" content="img/icono.png">
-<style>
-/* Layout: single column landing — hero, why, features, screenshots strip, privacy & help */
-:root{
-  --bg:#F3F5FB; --surface:#FFFFFF; --ink:#23253A; --muted:#62678A; --line:#E1E5F0;
-  --accent:#F07A2E; --sun:#FFD25A; --soft:#FFF4D6;
-  --c1:#F07A2E; --c2:#139AA0; --c3:#7B5CE6; --c4:#DE4F92; --c5:#1F9E66;
-  --font-d:"Baloo 2","Nunito",ui-rounded,system-ui,sans-serif;
-  --font-b:"Nunito",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#141625; --surface:#1E2134; --ink:#EEF0F9; --muted:#A3A8C4; --line:#2F3349; --accent:#FF9A55; --soft:#2A2A3A; --c1:#FF9A55; --c2:#3CC9CE; --c3:#A58BFF; --c4:#FF7EB6; --c5:#4FD08F; color-scheme:dark }}
-:root[data-theme="dark"]{--bg:#141625; --surface:#1E2134; --ink:#EEF0F9; --muted:#A3A8C4; --line:#2F3349; --accent:#FF9A55; --soft:#2A2A3A; --c1:#FF9A55; --c2:#3CC9CE; --c3:#A58BFF; --c4:#FF7EB6; --c5:#4FD08F; color-scheme:dark}
-*{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:17px;line-height:1.55}
-.wrap{max-width:920px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--font-d);line-height:1.1;margin:0;text-wrap:balance}
-p{margin:0;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-a{color:var(--accent);font-weight:800}
-a.mail{color:var(--muted);opacity:.6;font-weight:600}
-section{padding-block:36px}
-.hero{padding-block:48px 28px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
-.hero img{width:120px;height:120px;border-radius:28px;box-shadow:0 10px 30px rgba(240,122,46,.25)}
-.hero h1{font-size:clamp(44px,8vw,68px);letter-spacing:-.01em}
-.hero .tag{font-size:clamp(19px,2.6vw,23px);font-weight:700;color:var(--muted);margin-top:6px;max-width:34ch}
-.badge{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:var(--ink);color:var(--bg);font-weight:800;border-radius:14px;padding:10px 16px;font-size:15px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chip{background:var(--soft);border-radius:999px;padding:5px 12px;font-weight:800;font-size:14px}
-.why{background:var(--surface);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px}
-.why h2{font-size:28px}
-.why p{max-width:65ch;color:var(--muted);font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:18px}
-.f{background:var(--surface);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:6px}
-.f .ic{font-size:30px;line-height:1}
-.f h3{font-size:20px}
-.f p{color:var(--muted);font-size:15.5px;font-weight:600}
-.sech{font-size:30px}
-.shots{display:flex;gap:14px;overflow-x:auto;padding-block:16px 8px;scroll-snap-type:x mandatory}
-.shots figure{margin:0;flex:none;width:min(62vw,240px);scroll-snap-align:start}
-.shots img{width:100%;border-radius:22px;display:block;border:1px solid var(--line)}
-.shots figcaption{font-size:14px;font-weight:800;color:var(--muted);margin-top:6px;text-align:center}
-.free{background:var(--soft);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px}
-.free h2{font-size:26px}
-#privacidad{padding-block:8px 0}
-.legal{background:transparent;border-top:1px solid var(--line);border-radius:0;padding:10px 0 0;display:flex;flex-direction:column;gap:1px;font-size:10.5px;line-height:1.4;color:var(--muted)}
-.legal h2.h2i{font-size:12px;gap:6px;margin-bottom:2px}
-.legal .hi{width:18px;height:18px;border-radius:5px;font-size:10px;transform:none}
-.legal h3{font-size:10.5px;margin-top:3px;color:var(--ink);font-family:var(--font-b);font-weight:800}
-.legal h3::before{display:none}
-.legal p{max-width:none;text-align:left;hyphens:manual}
-footer{padding-block:28px 48px;color:var(--muted);font-size:14px;font-weight:600}
-/* color y gracia */
-.logo span{display:inline-block}
-.logo span:nth-child(1){color:var(--c1);transform:rotate(-4deg)}
-.logo span:nth-child(2){color:var(--c2);transform:translateY(-3px)}
-.logo span:nth-child(3){color:var(--c3);transform:rotate(3deg)}
-.logo span:nth-child(4){color:var(--c4);transform:translateY(2px)}
-.logo span:nth-child(5){color:var(--c5);transform:rotate(-3deg)}
-.logo span:nth-child(6){color:var(--c1);transform:translateY(-2px) rotate(4deg)}
-.hero .tag{color:var(--ink);opacity:.82}
-.hero img{transform:rotate(-4deg)}
-.chip:nth-child(1){background:color-mix(in srgb,var(--c5) 18%,var(--surface))}
-.chip:nth-child(2){background:color-mix(in srgb,var(--c1) 18%,var(--surface))}
-.chip:nth-child(3){background:color-mix(in srgb,var(--c3) 18%,var(--surface))}
-.chip:nth-child(4){background:color-mix(in srgb,var(--c2) 18%,var(--surface))}
-.ttl{display:inline-block;color:var(--c1)!important}
-h2,.f h3{color:var(--c1)!important}
-.t1{--tc:var(--c1)}
-.t2{--tc:var(--c2)}
-.t3{--tc:var(--c3)}
-.t4{--tc:var(--c4)}
-.t5{--tc:var(--c5)}
-.why h2+p{margin-top:2px}
-.h2i{display:flex;align-items:center;gap:12px;font-size:28px}
-.h2i .ttl{min-width:0}
-.hi{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:25px;line-height:1;flex:none;background:color-mix(in srgb,var(--bc) 18%,var(--surface));transform:rotate(-5deg)}
-.h2i:nth-of-type(even) .hi{transform:rotate(5deg)}
-@media (max-width:520px){.h2i{font-size:24px}.hi{width:42px;height:42px;font-size:22px}}
-.f{--fc:var(--c1)}
-.f:nth-child(5n+2){--fc:var(--c2)}.f:nth-child(5n+3){--fc:var(--c3)}.f:nth-child(5n+4){--fc:var(--c4)}.f:nth-child(5n+5){--fc:var(--c5)}
-.f .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:27px;background:color-mix(in srgb,var(--fc) 16%,var(--surface))}
-.f h3{color:var(--fc)}
-.f{border-top:4px solid color-mix(in srgb,var(--fc) 70%,transparent)}
-.free{background:color-mix(in srgb,var(--c5) 12%,var(--surface))}
-.legal h3{display:flex;align-items:center;gap:8px}
-.legal h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c3);flex:none}
-.legal h3:nth-of-type(5n+2)::before{background:var(--c1)}.legal h3:nth-of-type(5n+3)::before{background:var(--c2)}.legal h3:nth-of-type(5n+4)::before{background:var(--c4)}.legal h3:nth-of-type(5n+5)::before{background:var(--c5)}
-.shots figure:nth-child(odd) img{transform:rotate(-1.2deg)}.shots figure:nth-child(even) img{transform:rotate(1.2deg)}
-.shots{padding-inline:4px}
-.banner{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 10px 30px rgba(35,37,58,.12)}
-.top{margin:8px 0 26px}.bannerlink{display:block;border-radius:24px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.dl{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 18px;margin-top:18px}
-.store{display:inline-flex;align-items:center;gap:10px;background:#111;color:#fff;text-decoration:none;border-radius:14px;padding:9px 20px 9px 16px;font-weight:700;font-size:21px;line-height:1.05;box-shadow:0 6px 16px rgba(0,0,0,.18)}
-.store small{display:block;font-size:12px;font-weight:600;opacity:.85}.store .ap{flex:none}
-.store:hover{transform:translateY(-1px)}
-.store.soon{cursor:default}.store.soon:hover{transform:none}
-.dl .chips{justify-content:center}
-@media (prefers-color-scheme:dark){.store{background:#fff;color:#111}}
-@media (max-width:520px){.hero{grid-template-columns:1fr}.hero img{width:96px;height:96px}}
-</style>
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="alternate" type="application/rss+xml" title="Blog de Tikitú" href="https://davidrovellada.github.io/Tikit/feed.xml">
+<meta property="og:site_name" content="Tikitú">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tikitú: rutinas con pictogramas, puntos y premios para niños (TDAH, TEA)">
+<meta property="og:description" content="Tikitú es una app gratuita para iPhone y iPad que ayuda a los niños a hacer sus rutinas con pictogramas, puntos y premios. Pensada para niños con TDAH, TEA, altas capacidades o dislexia, y útil para todas las familias. Sin anuncios y sin cuentas.">
+<meta property="og:url" content="https://davidrovellada.github.io/Tikit/">
+<meta property="og:image" content="https://davidrovellada.github.io/Tikit/img/encabezado.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6841043798">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=1796078619">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://davidrovellada.github.io/Tikit/#org","name":"Tikitú","url":"https://davidrovellada.github.io/Tikit/","logo":"https://davidrovellada.github.io/Tikit/img/icono.png","email":"davidrovellada@gmail.com"},{"@type":"WebSite","@id":"https://davidrovellada.github.io/Tikit/#web","name":"Tikitú","url":"https://davidrovellada.github.io/Tikit/","inLanguage":"es","publisher":{"@id":"https://davidrovellada.github.io/Tikit/#org"}},{"@type":"MobileApplication","@id":"https://davidrovellada.github.io/Tikit/#app","name":"Tikitú: tareas y premios","alternateName":"Tikitú","description":"Tikitú es una app gratuita para iPhone y iPad que ayuda a los niños a hacer sus rutinas con pictogramas, puntos y premios. Pensada para niños con TDAH, TEA, altas capacidades o dislexia, y útil para todas las familias. Sin anuncios y sin cuentas.","operatingSystem":"iOS, iPadOS","applicationCategory":"LifestyleApplication","applicationSubCategory":"Educación","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"image":"https://davidrovellada.github.io/Tikit/img/icono.png","url":"https://davidrovellada.github.io/Tikit/","screenshot":["https://davidrovellada.github.io/Tikit/img/1-hoy.jpg","https://davidrovellada.github.io/Tikit/img/2-modo-foco.jpg","https://davidrovellada.github.io/Tikit/img/3-temporizador.jpg","https://davidrovellada.github.io/Tikit/img/4-calendario.jpg","https://davidrovellada.github.io/Tikit/img/5-tienda.jpg","https://davidrovellada.github.io/Tikit/img/6-pictogramas.jpg"],"featureList":["Tareas con pictogramas o fotos","Puntos por tarea y por hijo","Tienda de premios","Temporizador visual","Modo foco","Modo calma","Calendario diario, semanal y mensual","Casi 500 pictogramas","Control parental con PIN","Educación financiera"],"audience":{"@type":"PeopleAudience","audienceType":"Padres y madres de niños y niñas, incluidos niños con TDAH, TEA, altas capacidades o dislexia"},"publisher":{"@id":"https://davidrovellada.github.io/Tikit/#org"}},{"@type":"FAQPage","@id":"https://davidrovellada.github.io/Tikit/#preguntas","mainEntity":[{"@type":"Question","name":"¿Qué es Tikitú?","acceptedAnswer":{"@type":"Answer","text":"Tikitú es una app gratuita para iPhone y iPad que organiza las tareas diarias de los niños con pictogramas, puntos y una tienda de premios. Los niños marcan las tareas que hacen, ganan puntos y los canjean por premios que eligen sus padres."}},{"@type":"Question","name":"¿Tikitú es gratis?","acceptedAnswer":{"@type":"Answer","text":"Sí. Tikitú es gratis, no tiene anuncios ni compras dentro de la app y no pide crear una cuenta. Se mantiene con enlaces de afiliado a Amazon que solo ven los padres, en la zona protegida con PIN."}},{"@type":"Question","name":"¿Sirve para niños con TEA, TDAH, altas capacidades o dislexia?","acceptedAnswer":{"@type":"Answer","text":"Sí, está diseñada pensando en ellos. Usa pictogramas en lugar de texto, un temporizador visual, un modo foco que muestra una sola tarea y un modo calma sin animaciones. Es una herramienta de apoyo para casa y no sustituye la orientación de profesionales."}},{"@type":"Question","name":"¿Desde qué edad se puede usar?","acceptedAnswer":{"@type":"Answer","text":"Es para todas las edades. Gracias a los pictogramas la pueden usar niños que aún no saben leer, y los padres van cambiando las tareas y los premios a medida que crecen, desde lavarse los dientes hasta hacer los deberes o ayudar en casa."}},{"@type":"Question","name":"¿Cómo enseña educación financiera a los niños?","acceptedAnswer":{"@type":"Answer","text":"Los puntos funcionan como dinero. Los niños aprenden que se ganan con esfuerzo, que cada premio tiene un precio, a ahorrar para algo que cuesta más, a esperar en vez de gastar en lo primero y a elegir entre varias opciones. Los puntos solo se gastan cuando compran un premio."}},{"@type":"Question","name":"¿Cómo funciona el temporizador visual?","acceptedAnswer":{"@type":"Answer","text":"Es un disco rojo que se va vaciando, de 5 a 60 minutos, para que el niño vea cuánto tiempo le queda sin necesidad de saber leer la hora. Se puede usar con cualquier tarea y sigue visible mientras usa la app."}},{"@type":"Question","name":"¿Se puede usar con varios hijos?","acceptedAnswer":{"@type":"Answer","text":"Sí. Cada hijo tiene su propio perfil con sus tareas, sus puntos y su tienda de premios, y una misma tarea puede valer puntos distintos para cada uno."}},{"@type":"Question","name":"¿Puedo usar mis propias fotos?","acceptedAnswer":{"@type":"Answer","text":"Sí. Tikitú incluye casi 500 pictogramas con buscador en español y además puedes añadir tus propias fotos, sin límite, para tareas, premios y perfiles."}},{"@type":"Question","name":"¿Qué datos recoge Tikitú?","acceptedAnswer":{"@type":"Answer","text":"Ninguno. Tikitú no recoge, no envía y no vende datos personales. Todo se guarda solo en tu iPhone o iPad y no necesita conexión a internet para funcionar."}},{"@type":"Question","name":"¿Está disponible para Android?","acceptedAnswer":{"@type":"Answer","text":"De momento Tikitú está disponible solo para iPhone y iPad."}}]}]}</script>
 </head>
 <body>
-
 <div class="wrap" lang="es">
+<nav class="nav" aria-label="Principal"><a class="brand" href="./"><img src="img/icono.png" alt="" width="30" height="30">Tikitú</a><div class="navl"><a href="./" aria-current="page">Inicio</a><a href="blog/">Blog</a><a href="./#preguntas">Preguntas</a></div></nav>
   <header class="top">
     <h1 class="sr">Tikitú: tareas con pictogramas, puntos y premios</h1>
-    <div class="bannerlink"><!-- PRONTO: al publicarse, volver a <a class="bannerlink" href="https://apps.apple.com/app/id6841043798" aria-label="Descargar Tikitú en la App Store"> -->
+    <div class="bannerlink">
       <img class="banner" src="img/encabezado.jpg" width="1600" height="686" alt="Tikitú: tareas con pictogramas, puntos y premios que ellos eligen. Temporizador, modo foco y su tienda.">
     </div>
     <div class="dl">
-      <span class="store soon" data-store-url="https://apps.apple.com/app/id6841043798"><svg class="ap" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>Muy pronto en la</small>App Store</span></span>
+      <span class="store soon"><svg class="ap" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>Muy pronto en la</small>App Store</span></span>
       <div class="chips"><span class="chip">Gratis</span><span class="chip">Sin anuncios</span><span class="chip">Sin cuentas</span><span class="chip">Para iPhone y iPad</span></div>
     </div>
+    <p class="lead">Tikitú es una app gratuita para iPhone y iPad que ayuda a los niños y niñas a hacer sus rutinas con <b>pictogramas</b>, ganar <b>puntos</b> y canjearlos por <b>premios</b> que eligen sus padres. Está pensada especialmente para niños con TDAH, TEA, altas capacidades o dislexia.</p>
   </header>
 
   <section>
@@ -162,6 +76,11 @@ h2,.f h3{color:var(--c1)!important}
   </section>
 
 
+
+  <section id="preguntas">
+    <h2 class="h2i"><span class="hi" style="--bc:var(--c2)" aria-hidden="true">❓</span><span class="ttl">Preguntas frecuentes</span></h2>
+    <div class="faq"><details class="qa"><summary><h3>¿Qué es Tikitú?</h3></summary><p>Tikitú es una app gratuita para iPhone y iPad que organiza las tareas diarias de los niños con pictogramas, puntos y una tienda de premios. Los niños marcan las tareas que hacen, ganan puntos y los canjean por premios que eligen sus padres.</p></details><details class="qa"><summary><h3>¿Tikitú es gratis?</h3></summary><p>Sí. Tikitú es gratis, no tiene anuncios ni compras dentro de la app y no pide crear una cuenta. Se mantiene con enlaces de afiliado a Amazon que solo ven los padres, en la zona protegida con PIN.</p></details><details class="qa"><summary><h3>¿Sirve para niños con TEA, TDAH, altas capacidades o dislexia?</h3></summary><p>Sí, está diseñada pensando en ellos. Usa pictogramas en lugar de texto, un temporizador visual, un modo foco que muestra una sola tarea y un modo calma sin animaciones. Es una herramienta de apoyo para casa y no sustituye la orientación de profesionales.</p></details><details class="qa"><summary><h3>¿Desde qué edad se puede usar?</h3></summary><p>Es para todas las edades. Gracias a los pictogramas la pueden usar niños que aún no saben leer, y los padres van cambiando las tareas y los premios a medida que crecen, desde lavarse los dientes hasta hacer los deberes o ayudar en casa.</p></details><details class="qa"><summary><h3>¿Cómo enseña educación financiera a los niños?</h3></summary><p>Los puntos funcionan como dinero. Los niños aprenden que se ganan con esfuerzo, que cada premio tiene un precio, a ahorrar para algo que cuesta más, a esperar en vez de gastar en lo primero y a elegir entre varias opciones. Los puntos solo se gastan cuando compran un premio.</p></details><details class="qa"><summary><h3>¿Cómo funciona el temporizador visual?</h3></summary><p>Es un disco rojo que se va vaciando, de 5 a 60 minutos, para que el niño vea cuánto tiempo le queda sin necesidad de saber leer la hora. Se puede usar con cualquier tarea y sigue visible mientras usa la app.</p></details><details class="qa"><summary><h3>¿Se puede usar con varios hijos?</h3></summary><p>Sí. Cada hijo tiene su propio perfil con sus tareas, sus puntos y su tienda de premios, y una misma tarea puede valer puntos distintos para cada uno.</p></details><details class="qa"><summary><h3>¿Puedo usar mis propias fotos?</h3></summary><p>Sí. Tikitú incluye casi 500 pictogramas con buscador en español y además puedes añadir tus propias fotos, sin límite, para tareas, premios y perfiles.</p></details><details class="qa"><summary><h3>¿Qué datos recoge Tikitú?</h3></summary><p>Ninguno. Tikitú no recoge, no envía y no vende datos personales. Todo se guarda solo en tu iPhone o iPad y no necesita conexión a internet para funcionar.</p></details><details class="qa"><summary><h3>¿Está disponible para Android?</h3></summary><p>De momento Tikitú está disponible solo para iPhone y iPad.</p></details></div>
+  </section>
   <section id="privacidad">
     <div class="legal">
       <h2 class="h2i"><span class="hi" style="--bc:var(--c3)" aria-hidden="true">🔒</span><span class="ttl t3">Privacidad</span></h2>
@@ -181,7 +100,7 @@ h2,.f h3{color:var(--c1)!important}
     </div>
   </section>
 
-  <footer>Tikitú · Rutinas con puntos para niños · 2026</footer>
+<footer><div class="fl"><a href="./">Inicio</a><a href="blog/">Blog</a><a href="./#preguntas">Preguntas frecuentes</a><a href="./#privacidad">Privacidad</a></div>Tikitú · Rutinas con pictogramas, puntos y premios para niños · 2026</footer>
 </div>
 
 </body>

@@ -1,0 +1,10 @@
+# Datos de la web. Cambia aquí y vuelve a generar con: python3 _src/build.py
+name: Tikitú
+# Dirección pública de la web (sin barra final). Al conectar el dominio propio, cambia esta línea y pon domain.
+url: https://davidrovellada.github.io/Tikit
+domain: ""            # p. ej. tikitu.app  → crea el archivo CNAME
+app_store_id: "6841043798"
+app_store_live: false # true cuando Apple la publique: el botón pasa a «Descárgala en la App Store»
+email: davidrovellada@gmail.com
+author: Equipo de Tikitú
+description: Tikitú es una app gratuita para iPhone y iPad que ayuda a los niños a hacer sus rutinas con pictogramas, puntos y premios. Pensada para niños con TDAH, TEA, altas capacidades o dislexia, y útil para todas las familias. Sin anuncios y sin cuentas.
