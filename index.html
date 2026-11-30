@@ -14,18 +14,19 @@
 :root{
   --bg:#F3F5FB; --surface:#FFFFFF; --ink:#23253A; --muted:#62678A; --line:#E1E5F0;
   --accent:#F07A2E; --sun:#FFD25A; --soft:#FFF4D6;
+  --c1:#F07A2E; --c2:#139AA0; --c3:#7B5CE6; --c4:#DE4F92; --c5:#1F9E66;
   --font-d:"Baloo 2","Nunito",ui-rounded,system-ui,sans-serif;
   --font-b:"Nunito",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#141625; --surface:#1E2134; --ink:#EEF0F9; --muted:#A3A8C4; --line:#2F3349; --accent:#FF9A55; --soft:#2A2A3A; color-scheme:dark }}
-:root[data-theme="dark"]{--bg:#141625; --surface:#1E2134; --ink:#EEF0F9; --muted:#A3A8C4; --line:#2F3349; --accent:#FF9A55; --soft:#2A2A3A; color-scheme:dark}
+  --bg:#141625; --surface:#1E2134; --ink:#EEF0F9; --muted:#A3A8C4; --line:#2F3349; --accent:#FF9A55; --soft:#2A2A3A; --c1:#FF9A55; --c2:#3CC9CE; --c3:#A58BFF; --c4:#FF7EB6; --c5:#4FD08F; color-scheme:dark }}
+:root[data-theme="dark"]{--bg:#141625; --surface:#1E2134; --ink:#EEF0F9; --muted:#A3A8C4; --line:#2F3349; --accent:#FF9A55; --soft:#2A2A3A; --c1:#FF9A55; --c2:#3CC9CE; --c3:#A58BFF; --c4:#FF7EB6; --c5:#4FD08F; color-scheme:dark}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:17px;line-height:1.55}
 .wrap{max-width:920px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1,h2,h3{font-family:var(--font-d);line-height:1.1;margin:0;text-wrap:balance}
-p{margin:0}
+p{margin:0;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 a{color:var(--accent);font-weight:800}
 section{padding-block:36px}
 .hero{padding-block:48px 28px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
@@ -55,16 +56,53 @@ section{padding-block:36px}
 .legal h3{font-size:19px;margin-top:6px}
 .legal p{max-width:70ch}
 footer{padding-block:28px 48px;color:var(--muted);font-size:14px;font-weight:600}
+/* color y gracia */
+.logo span{display:inline-block}
+.logo span:nth-child(1){color:var(--c1);transform:rotate(-4deg)}
+.logo span:nth-child(2){color:var(--c2);transform:translateY(-3px)}
+.logo span:nth-child(3){color:var(--c3);transform:rotate(3deg)}
+.logo span:nth-child(4){color:var(--c4);transform:translateY(2px)}
+.logo span:nth-child(5){color:var(--c5);transform:rotate(-3deg)}
+.logo span:nth-child(6){color:var(--c1);transform:translateY(-2px) rotate(4deg)}
+.hero .tag{color:var(--ink);opacity:.82}
+.hero img{transform:rotate(-4deg)}
+.chip:nth-child(1){background:color-mix(in srgb,var(--c5) 18%,var(--surface))}
+.chip:nth-child(2){background:color-mix(in srgb,var(--c1) 18%,var(--surface))}
+.chip:nth-child(3){background:color-mix(in srgb,var(--c3) 18%,var(--surface))}
+.chip:nth-child(4){background:color-mix(in srgb,var(--c2) 18%,var(--surface))}
+.ttl{display:inline-block;padding-bottom:10px;background-repeat:no-repeat;background-position:left bottom;background-size:120px 9px;color:var(--tc,var(--ink))}
+.t1{--tc:var(--c1);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 9'%3E%3Cpath d='M2 6c10-6 18 2 28-1s18-5 28 0 18 3 28-1 18-4 32 0' fill='none' stroke='%23F07A2E' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")}
+.t2{--tc:var(--c2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 9'%3E%3Cpath d='M2 6c10-6 18 2 28-1s18-5 28 0 18 3 28-1 18-4 32 0' fill='none' stroke='%23139AA0' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")}
+.t3{--tc:var(--c3);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 9'%3E%3Cpath d='M2 6c10-6 18 2 28-1s18-5 28 0 18 3 28-1 18-4 32 0' fill='none' stroke='%237B5CE6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")}
+.t4{--tc:var(--c4);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 9'%3E%3Cpath d='M2 6c10-6 18 2 28-1s18-5 28 0 18 3 28-1 18-4 32 0' fill='none' stroke='%23DE4F92' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")}
+.t5{--tc:var(--c5);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 9'%3E%3Cpath d='M2 6c10-6 18 2 28-1s18-5 28 0 18 3 28-1 18-4 32 0' fill='none' stroke='%231F9E66' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")}
+.why h2+p{margin-top:2px}
+.h2i{display:flex;align-items:center;gap:12px;font-size:28px}
+.h2i .ttl{min-width:0}
+.hi{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:25px;line-height:1;flex:none;background:color-mix(in srgb,var(--bc) 18%,var(--surface));transform:rotate(-5deg)}
+.h2i:nth-of-type(even) .hi{transform:rotate(5deg)}
+@media (max-width:520px){.h2i{font-size:24px}.hi{width:42px;height:42px;font-size:22px}}
+.f{--fc:var(--c1)}
+.f:nth-child(5n+2){--fc:var(--c2)}.f:nth-child(5n+3){--fc:var(--c3)}.f:nth-child(5n+4){--fc:var(--c4)}.f:nth-child(5n+5){--fc:var(--c5)}
+.f .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:27px;background:color-mix(in srgb,var(--fc) 16%,var(--surface))}
+.f h3{color:var(--fc)}
+.f{border-top:4px solid color-mix(in srgb,var(--fc) 70%,transparent)}
+.free{background:color-mix(in srgb,var(--c5) 12%,var(--surface))}
+.legal h3{display:flex;align-items:center;gap:8px}
+.legal h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c3);flex:none}
+.legal h3:nth-of-type(5n+2)::before{background:var(--c1)}.legal h3:nth-of-type(5n+3)::before{background:var(--c2)}.legal h3:nth-of-type(5n+4)::before{background:var(--c4)}.legal h3:nth-of-type(5n+5)::before{background:var(--c5)}
+.shots figure:nth-child(odd) img{transform:rotate(-1.2deg)}.shots figure:nth-child(even) img{transform:rotate(1.2deg)}
+.shots{padding-inline:4px}
 @media (max-width:520px){.hero{grid-template-columns:1fr}.hero img{width:96px;height:96px}}
 </style>
 </head>
 <body>
 
-<div class="wrap">
+<div class="wrap" lang="es">
   <header class="hero">
     <img src="img/icono.png" alt="Icono de Tikitú: Tiki, una mascota naranja">
     <div>
-      <h1>Tikitú</h1>
+      <h1 class="logo" aria-label="Tikitú"><span>T</span><span>i</span><span>k</span><span>i</span><span>t</span><span>ú</span></h1>
       <p class="tag">La app de pictogramas que ayuda a los peques con sus rutinas diarias y con su educación financiera.</p>
       <div class="chips"><span class="chip">Gratis</span><span class="chip">Sin anuncios</span><span class="chip">Sin cuentas</span><span class="chip">Para iPhone</span></div>
       <span class="badge">Próximamente en la App Store</span>
@@ -73,11 +111,11 @@ footer{padding-block:28px 48px;color:var(--muted);font-size:14px;font-weight:600
 
   <section>
     <div class="why">
-      <h2>Para todos los niños y niñas</h2>
+      <h2 class="h2i"><span class="hi" style="--bc:var(--c1)" aria-hidden="true">🧒</span><span class="ttl t1">Para todos los niños y niñas</span></h2>
       <p>Tikitú ayuda a cualquier familia a crear rutinas: los niños hacen sus tareas, ganan puntos y deciden cómo gastarlos en su propia tienda de premios.</p>
-      <h2 style="margin-top:12px">Educación financiera desde pequeños</h2>
+      <h2 class="h2i" style="margin-top:14px"><span class="hi" style="--bc:var(--c5)" aria-hidden="true">🐷</span><span class="ttl t5">Educación financiera desde pequeños</span></h2>
       <p>Con los puntos aprenden lo básico del dinero jugando: que las cosas se ganan con esfuerzo, que cada premio tiene un precio, a ahorrar para algo que cuesta más, a esperar en vez de gastar en lo primero que ven y a elegir entre varias opciones. Los puntos solo se gastan cuando compran, igual que el dinero de verdad.</p>
-      <h2 style="margin-top:12px">Especialmente útil para niños neurodivergentes</h2>
+      <h2 class="h2i" style="margin-top:14px"><span class="hi" style="--bc:var(--c3)" aria-hidden="true">💡</span><span class="ttl t3">Especialmente útil para niños neurodivergentes</span></h2>
       <p>Está diseñada pensando en niños y niñas con TDAH, autismo u otras formas de neurodivergencia, que pierden el interés antes de llegar a la meta o se desmotivan nada más conseguirla. En vez de un único premio lejano, hay pequeñas recompensas por el camino, sorpresas que mantienen la novedad, un temporizador visual, un modo foco con una sola tarea y una meta nueva siempre a la vista.</p>
     </div>
     <div class="grid">
@@ -95,7 +133,7 @@ footer{padding-block:28px 48px;color:var(--muted);font-size:14px;font-weight:600
   </section>
 
   <section>
-    <h2 class="sech">Así es Tikitú</h2>
+    <h2 class="h2i"><span class="hi" style="--bc:var(--c4)" aria-hidden="true">📱</span><span class="ttl t4">Así es Tikitú</span></h2>
     <div class="shots">
       <figure><img src="img/1-hoy.jpg" alt="Pantalla Hoy con Tiki, la meta y las tareas del día" loading="lazy"><figcaption>El día de hoy</figcaption></figure>
       <figure><img src="img/2-modo-foco.jpg" alt="Modo foco con una sola tarea" loading="lazy"><figcaption>Modo foco</figcaption></figure>
@@ -108,14 +146,14 @@ footer{padding-block:28px 48px;color:var(--muted);font-size:14px;font-weight:600
 
   <section>
     <div class="free">
-      <h2>Gratis y sin anuncios</h2>
+      <h2 class="h2i"><span class="hi" style="--bc:var(--c5)" aria-hidden="true">🎁</span><span class="ttl t5">Gratis y sin anuncios</span></h2>
       <p>Tikitú es gratuita y no muestra publicidad. Se mantiene con aportaciones voluntarias dentro de la app y con las comisiones de las ideas de premios en Amazon que los padres pueden consultar desde la zona de padres, protegida con PIN.</p>
     </div>
   </section>
 
   <section id="privacidad">
     <div class="legal">
-      <h2>Privacidad</h2>
+      <h2 class="h2i"><span class="hi" style="--bc:var(--c3)" aria-hidden="true">🔒</span><span class="ttl t3">Privacidad</span></h2>
       <p>Última actualización: 30 de noviembre de 2026.</p>
       <h3>Resumen</h3>
       <p>Tikitú no recoge, no envía y no vende datos personales. No tiene anuncios, no hace seguimiento y no necesita crear una cuenta.</p>
