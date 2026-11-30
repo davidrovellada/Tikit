@@ -93,4 +93,8 @@ Mucho más de lo que parece. Según la Organización Mundial de la Salud, en tor
 
 No todas las personas prefieren las mismas palabras. Muchas personas autistas prefieren decir «soy autista» y otras «tengo autismo» o «persona con TEA». Ante la duda, **pregunta y respeta** cómo quiere que se hable de él o de ella. Y evita expresiones como «padece» o «sufre», que lo presentan como una desgracia.
 
+## Si te has reconocido (o has reconocido a tu hijo)
+
+Si al leer esto piensas «esto le pasa a mi hijo», o llevas tiempo intentando cosas que no funcionan, **no estás solo**. Ese es justo el motivo de este blog: acompañar a las familias que tienen dudas, dar ideas a las que ya no saben qué probar y ayudar a abuelos, tíos, maestros y amigos a entender lo que a veces solo se ve de puertas para adentro. El primer paso es hablarlo con su pediatra o con el equipo de orientación del colegio. Ningún niño debería quedarse sin valorar, sin acompañar y sin ser respetado.
+
 > Entender cómo funciona un cerebro distinto no es hacerle un favor: es darle la oportunidad de mostrar todo lo que es.

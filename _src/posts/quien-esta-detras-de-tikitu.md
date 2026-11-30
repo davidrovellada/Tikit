@@ -8,7 +8,8 @@ keywords: [Tikitú, neurodivergencia, familia, TDAH, TEA, altas capacidades, dis
 summary:
   - Tikitú lo ha creado David, padre y marido de personas neurodivergentes. No es psicólogo ni médico.
   - Nació de la vida diaria en casa, de buscar algo claro, sencillo y sin distracciones para las rutinas.
-  - En este blog contará lo que funciona en casa, siempre con fuentes y sin sustituir a los profesionales.
+  - Este blog quiere acompañar a las familias con dudas o que ya no saben qué intentar, ayudar a familiares, maestros y amigos a comprender, y que la sociedad normalice que hay mentes que funcionan diferente.
+  - Contará lo que funciona en casa, errores y aprendizajes incluidos, siempre con fuentes y sin sustituir a los profesionales.
 faq:
   - q: ¿Quién ha creado Tikitú?
     a: Tikitú lo ha creado David Rovellada, padre y marido de personas neurodivergentes, a partir de lo que ha vivido y aprendido en casa. No es psicólogo ni médico.
@@ -40,9 +41,19 @@ Quería algo **claro, sencillo y sin distracciones**:
 
 Así nació **Tikitú**. La hice para nosotros y la comparto **gratis, sin anuncios y sin recoger datos**, porque sé que hay muchas familias buscando lo mismo.
 
+## Para qué existe este blog
+
+**Para los padres y madres que tienen dudas.** Los que intuyen que su pequeño funciona de forma distinta pero no terminan de verlo claro, y los que ya no saben qué más intentar para ayudarle. Aquí quiero ofrecer comprensión, ideas y trucos, y compartir errores, experiencias y aprendizajes. Para acompañaros y que **no os sintáis solos**.
+
+**Para los que están alrededor.** Muchas veces lo que pasa en una familia neurodivergente se queda de puertas para adentro, y a los abuelos, tíos y demás familiares les cuesta entender lo que está sucediendo. También es para los maestros y para los amigos del cole. Para que puedan **comprender y ayudar mejor**.
+
+**Para toda la sociedad.** Para que normalicemos que existen otros tipos de funcionamiento de la mente y del sistema nervioso: **ni mejores ni peores, simplemente diferentes**.
+
+Y, sobre todo, para que **ningún niño o niña neurodivergente se quede sin valorar, sin acompañar y sin ser respetado** por quienes le rodean.
+
 ## Qué vas a encontrar en este blog
 
-- **Lo que nos funciona en casa**, explicado paso a paso, con ejemplos que puedas copiar.
+- **Lo que nos funciona en casa**, explicado paso a paso, con ejemplos que puedas copiar. Y también **lo que no nos funcionó**, porque de los errores se aprende tanto como de los aciertos.
 - **Información contrastada**, con enlaces a asociaciones y fuentes fiables, para que puedas profundizar.
 - **Mitos y realidades** sobre el TDAH, el TEA, las altas capacidades o la dislexia, para que la gente de alrededor (familia, amigos, profesores) entienda mejor a nuestros hijos.
 - **Educación financiera** para niños, porque aprender a gestionar el dinero también es aprender a esperar y a decidir.
