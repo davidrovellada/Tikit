@@ -104,6 +104,7 @@ h2,.f h3{color:var(--c1)!important}
 .store{display:inline-flex;align-items:center;gap:10px;background:#111;color:#fff;text-decoration:none;border-radius:14px;padding:9px 20px 9px 16px;font-weight:700;font-size:21px;line-height:1.05;box-shadow:0 6px 16px rgba(0,0,0,.18)}
 .store small{display:block;font-size:12px;font-weight:600;opacity:.85}.store .ap{flex:none}
 .store:hover{transform:translateY(-1px)}
+.store.soon{cursor:default}.store.soon:hover{transform:none}
 .dl .chips{justify-content:center}
 @media (prefers-color-scheme:dark){.store{background:#fff;color:#111}}
 @media (max-width:520px){.hero{grid-template-columns:1fr}.hero img{width:96px;height:96px}}
@@ -114,11 +115,11 @@ h2,.f h3{color:var(--c1)!important}
 <div class="wrap" lang="es">
   <header class="top">
     <h1 class="sr">Tikitú: tareas con pictogramas, puntos y premios</h1>
-    <a class="bannerlink" href="https://apps.apple.com/app/id6841043798" aria-label="Descargar Tikitú en la App Store">
+    <div class="bannerlink"><!-- PRONTO: al publicarse, volver a <a class="bannerlink" href="https://apps.apple.com/app/id6841043798" aria-label="Descargar Tikitú en la App Store"> -->
       <img class="banner" src="img/encabezado.jpg" width="1600" height="686" alt="Tikitú: tareas con pictogramas, puntos y premios que ellos eligen. Temporizador, modo foco y su tienda.">
-    </a>
+    </div>
     <div class="dl">
-      <a class="store" href="https://apps.apple.com/app/id6841043798"><svg class="ap" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M5 20h14"/></svg><span><small>Descárgala en la</small>App Store</span></a>
+      <span class="store soon" data-store-url="https://apps.apple.com/app/id6841043798"><svg class="ap" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>Muy pronto en la</small>App Store</span></span>
       <div class="chips"><span class="chip">Gratis</span><span class="chip">Sin anuncios</span><span class="chip">Sin cuentas</span><span class="chip">Para iPhone y iPad</span></div>
     </div>
   </header>
