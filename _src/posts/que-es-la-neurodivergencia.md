@@ -95,6 +95,8 @@ No todas las personas prefieren las mismas palabras. Muchas personas autistas pr
 
 ## Si te has reconocido (o has reconocido a tu hijo)
 
-Si al leer esto piensas «esto le pasa a mi hijo», o llevas tiempo intentando cosas que no funcionan, **no estás solo**. Ese es justo el motivo de este blog: acompañar a las familias que tienen dudas, dar ideas a las que ya no saben qué probar y ayudar a abuelos, tíos, maestros y amigos a entender lo que a veces solo se ve de puertas para adentro. El primer paso es hablarlo con su pediatra o con el equipo de orientación del colegio. Ningún niño debería quedarse sin valorar, sin acompañar y sin ser respetado.
+Si mientras leías has pensado «esto le pasa a mi hijo», o llevas tiempo probando cosas que no terminan de funcionar, quiero decirte algo: **no estás solo**. Precisamente para eso existe este blog: para acompañar a las familias que tienen dudas, dar ideas a las que ya no saben qué intentar y ayudar a abuelos, maestros y amigos a entender lo que tantas veces solo se ve de puertas para adentro.
+
+Un buen primer paso es hablarlo con su pediatra o con el equipo de orientación del colegio. Ningún niño debería quedarse sin valorar, sin acompañar o sin el respeto de quienes le rodean.
 
 > Entender cómo funciona un cerebro distinto no es hacerle un favor: es darle la oportunidad de mostrar todo lo que es.

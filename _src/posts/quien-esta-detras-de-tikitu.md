@@ -8,7 +8,7 @@ keywords: [Tikitú, neurodivergencia, familia, TDAH, TEA, altas capacidades, dis
 summary:
   - Tikitú lo ha creado David, padre y marido de personas neurodivergentes. No es psicólogo ni médico.
   - Nació de la vida diaria en casa, de buscar algo claro, sencillo y sin distracciones para las rutinas.
-  - Este blog quiere acompañar a las familias con dudas o que ya no saben qué intentar, ayudar a familiares, maestros y amigos a comprender, y que la sociedad normalice que hay mentes que funcionan diferente.
+  - El blog quiere acompañar a las familias con dudas o que ya no saben qué intentar, ayudar a comprender a familiares, maestros y amigos, y que la sociedad normalice que hay mentes que funcionan de forma diferente, ni mejor ni peor.
   - Contará lo que funciona en casa, errores y aprendizajes incluidos, siempre con fuentes y sin sustituir a los profesionales.
 faq:
   - q: ¿Quién ha creado Tikitú?
@@ -43,13 +43,15 @@ Así nació **Tikitú**. La hice para nosotros y la comparto **gratis, sin anunc
 
 ## Para qué existe este blog
 
-**Para los padres y madres que tienen dudas.** Los que intuyen que su pequeño funciona de forma distinta pero no terminan de verlo claro, y los que ya no saben qué más intentar para ayudarle. Aquí quiero ofrecer comprensión, ideas y trucos, y compartir errores, experiencias y aprendizajes. Para acompañaros y que **no os sintáis solos**.
+Este blog nace con un propósito sencillo: **que nadie tenga que recorrer este camino a oscuras**.
 
-**Para los que están alrededor.** Muchas veces lo que pasa en una familia neurodivergente se queda de puertas para adentro, y a los abuelos, tíos y demás familiares les cuesta entender lo que está sucediendo. También es para los maestros y para los amigos del cole. Para que puedan **comprender y ayudar mejor**.
+**Para las familias con dudas.** Para esos padres y madres que intuyen que su hijo funciona de otra manera pero no terminan de verlo claro, y para los que lo han probado casi todo y ya no saben qué más intentar. Aquí encontraréis comprensión, ideas y trucos que se pueden aplicar mañana mismo, y también errores, experiencias y aprendizajes contados con honestidad. Porque a veces lo que más ayuda es saber que **no estás solo**.
 
-**Para toda la sociedad.** Para que normalicemos que existen otros tipos de funcionamiento de la mente y del sistema nervioso: **ni mejores ni peores, simplemente diferentes**.
+**Para quienes están alrededor.** Mucho de lo que vive una familia neurodivergente ocurre de puertas para adentro, y desde fuera cuesta entenderlo. Este blog también es para los abuelos, los tíos y el resto de la familia; para los maestros, que pasan con nuestros hijos tantas horas como nosotros; y para los amigos del cole y sus familias. Para que, al comprender lo que pasa, puedan **ayudar de verdad**.
 
-Y, sobre todo, para que **ningún niño o niña neurodivergente se quede sin valorar, sin acompañar y sin ser respetado** por quienes le rodean.
+**Para toda la sociedad.** Para que se normalice algo que debería ser evidente: que existen otras formas de funcionar de la mente y del sistema nervioso, **ni mejores ni peores, simplemente diferentes**.
+
+Y, por encima de todo, para que **ningún niño o niña neurodivergente se quede sin valorar, sin acompañar o sin el respeto** de quienes le rodean.
 
 ## Qué vas a encontrar en este blog
 
