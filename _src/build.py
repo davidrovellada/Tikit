@@ -134,6 +134,7 @@ def load_posts():
         meta["body"] = markdown.markdown(text, extensions=["extra", "sane_lists", "toc"], extension_configs={"toc": {"permalink": False}})
         meta["words"] = len(re.findall(r"\w+", text))
         posts.append(meta)
+    posts.sort(key=lambda p: (p.get("order", 0),))
     posts.sort(key=lambda p: p["date"], reverse=True)
     return posts
 

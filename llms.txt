@@ -20,6 +20,11 @@
 - [Blog](https://davidrovellada.github.io/Tikit/blog/): rutinas visuales, pictogramas, neurodivergencia y educación financiera
 - [Privacidad](https://davidrovellada.github.io/Tikit/#privacidad)
 
+## Artículos
+- [Quién está detrás de Tikitú: un padre, no un psicólogo](https://davidrovellada.github.io/Tikit/blog/quien-esta-detras-de-tikitu/): Soy David, padre y marido de personas neurodivergentes. Te cuento por qué creé Tikitú, desde dónde escribo este blog y qué puedes esperar de él.
+- [¿Qué es la neurodivergencia? Explicada para familias, amigos y profesores](https://davidrovellada.github.io/Tikit/blog/que-es-la-neurodivergencia/): Qué significa ser neurodivergente, en qué se diferencia de neurodiversidad y neurotípico, qué condiciones incluye (TEA, TDAH, dislexia, altas capacidades…) y cómo acompañar a un niño neurodivergente.
+- [Rutinas visuales con pictogramas: cómo ayudan a niños con TEA y TDAH](https://davidrovellada.github.io/Tikit/blog/rutinas-visuales-pictogramas-tea-tdah/): Qué es una rutina visual, por qué los pictogramas ayudan a muchos niños con TEA y TDAH, y cómo hacer una en casa paso a paso, con ejemplos para la mañana y la noche.
+
 ## Preguntas frecuentes
 ### ¿Qué es Tikitú?
 Tikitú es una app gratuita para iPhone y iPad que organiza las tareas diarias de los niños con pictogramas, puntos y una tienda de premios. Los niños marcan las tareas que hacen, ganan puntos y los canjean por premios que eligen sus padres.

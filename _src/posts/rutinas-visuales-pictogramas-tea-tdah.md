@@ -1,9 +1,9 @@
 ---
 title: "Rutinas visuales con pictogramas: cómo ayudan a niños con TEA y TDAH"
 description: "Qué es una rutina visual, por qué los pictogramas ayudan a muchos niños con TEA y TDAH, y cómo hacer una en casa paso a paso, con ejemplos para la mañana y la noche."
-date: 2026-12-02
+date: 2026-12-01
+order: 3
 category: Rutinas
-draft: true
 keywords: [rutinas visuales, pictogramas, TEA, autismo, TDAH, agenda visual, anticipación]
 summary:
   - Una rutina visual muestra con dibujos (pictogramas) o fotos los pasos de un momento del día, en orden.

@@ -1,9 +1,9 @@
 ---
 title: "Quién está detrás de Tikitú: un padre, no un psicólogo"
 description: "Soy David, padre y marido de personas neurodivergentes. Te cuento por qué creé Tikitú, desde dónde escribo este blog y qué puedes esperar de él."
-date: 2026-11-30
+date: 2026-12-01
+order: 1
 category: Sobre Tikitú
-draft: true
 keywords: [Tikitú, neurodivergencia, familia, TDAH, TEA, altas capacidades, dislexia, crianza]
 summary:
   - Tikitú lo ha creado David, padre y marido de personas neurodivergentes. No es psicólogo ni médico.

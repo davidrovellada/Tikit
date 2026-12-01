@@ -2,8 +2,8 @@
 title: "¿Qué es la neurodivergencia? Explicada para familias, amigos y profesores"
 description: "Qué significa ser neurodivergente, en qué se diferencia de neurodiversidad y neurotípico, qué condiciones incluye (TEA, TDAH, dislexia, altas capacidades…) y cómo acompañar a un niño neurodivergente."
 date: 2026-12-01
+order: 2
 category: Neurodivergencia
-draft: true
 keywords: [neurodivergencia, neurodivergente, neurodiversidad, neurotípico, TEA, autismo, TDAH, dislexia, altas capacidades, AACC]
 summary:
   - Una persona neurodivergente es aquella cuyo cerebro funciona de forma diferente a lo que se considera habitual en la mayoría.
